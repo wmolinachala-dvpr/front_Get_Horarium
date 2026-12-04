@@ -1,0 +1,215 @@
+export const profiles = {
+  admin: {
+    name: "Dra. Marcela Vargas",
+    detail: "Rectoría Académica",
+    initials: "MV",
+  },
+  instructor: {
+    name: "Prof. Mauricio Estupiñán",
+    detail: "Ingeniería de Sistemas",
+    initials: "ME",
+  },
+  student: {
+    name: "Laura Jiménez",
+    detail: "Ing. de Sistemas · Semestre 5",
+    initials: "LJ",
+  },
+}
+
+export const navigation = {
+  admin: [
+    { id: "dashboard", label: "Panel principal", icon: "⌂" },
+    { id: "schedules", label: "Horarios", icon: "▦" },
+    { id: "environments", label: "Ambientes", icon: "□" },
+    { id: "users", label: "Usuarios", icon: "○" },
+    { id: "instructors", label: "Instructores", icon: "◇" },
+    { id: "reports", label: "Registros", icon: "≡" },
+    { id: "notifications", label: "Notificaciones", icon: "•" },
+  ],
+  instructor: [
+    { id: "dashboard", label: "Inicio", icon: "⌂" },
+    { id: "classes", label: "Mis clases", icon: "▦" },
+    { id: "environments", label: "Ambientes", icon: "□" },
+    { id: "absences", label: "Ausencias", icon: "–" },
+    { id: "notifications", label: "Notificaciones", icon: "•" },
+  ],
+  student: [
+    { id: "dashboard", label: "Inicio", icon: "⌂" },
+    { id: "subjects", label: "Mis materias", icon: "▦" },
+    { id: "environments", label: "Ambientes", icon: "□" },
+    { id: "notifications", label: "Notificaciones", icon: "•" },
+  ],
+}
+
+export const schedule = [
+  {
+    id: 1,
+    subject: "Cálculo Diferencial",
+    instructor: "Prof. R. Espinosa",
+    environment: "A-201",
+    day: "Lunes",
+    time: "07:00–09:00",
+    credits: 4,
+    color: "blue",
+  },
+  {
+    id: 2,
+    subject: "Álgebra Lineal",
+    instructor: "Prof. C. Mendoza",
+    environment: "B-105",
+    day: "Lunes",
+    time: "09:00–11:00",
+    credits: 3,
+    color: "violet",
+  },
+  {
+    id: 3,
+    subject: "Programación I",
+    instructor: "Prof. A. Morales",
+    environment: "Lab-3",
+    day: "Martes",
+    time: "14:00–16:00",
+    credits: 4,
+    color: "emerald",
+  },
+  {
+    id: 4,
+    subject: "Bases de Datos",
+    instructor: "Prof. A. Morales",
+    environment: "Lab-1",
+    day: "Miércoles",
+    time: "10:00–12:00",
+    credits: 4,
+    color: "amber",
+  },
+  {
+    id: 5,
+    subject: "Redes de Computadores",
+    instructor: "Prof. H. Quintero",
+    environment: "Lab-2",
+    day: "Jueves",
+    time: "08:00–10:00",
+    credits: 3,
+    color: "rose",
+  },
+  {
+    id: 6,
+    subject: "Comunicación Oral",
+    instructor: "Prof. S. Reyes",
+    environment: "C-102",
+    day: "Viernes",
+    time: "10:00–12:00",
+    credits: 2,
+    color: "cyan",
+  },
+]
+
+export const environments = [
+  {
+    id: 1,
+    name: "A-201",
+    building: "Bloque A · Piso 2",
+    type: "Ambiente magistral",
+    capacity: 45,
+    equipment: ["1 proyector", "1 pizarra inteligente", "2 parlantes"],
+    available: true,
+  },
+  {
+    id: 2,
+    name: "Lab-1",
+    building: "Bloque B · Piso 1",
+    type: "Laboratorio",
+    capacity: 30,
+    equipment: ["30 computadores", "1 proyector", "1 aire acondicionado"],
+    available: false,
+  },
+  {
+    id: 3,
+    name: "B-105",
+    building: "Bloque B · Piso 1",
+    type: "Ambiente magistral",
+    capacity: 60,
+    equipment: ["2 proyectores", "1 micrófono", "1 aire acondicionado"],
+    available: true,
+  },
+  {
+    id: 4,
+    name: "Lab-2",
+    building: "Bloque C · Piso 1",
+    type: "Laboratorio",
+    capacity: 25,
+    equipment: ["25 computadores", "1 impresora 3D", "1 proyector"],
+    available: true,
+  },
+]
+
+export const initialUsers = [
+  {
+    id: 1,
+    name: "Laura Jiménez",
+    role: "Estudiante",
+    roleId: "student",
+    email: "estudiante@und.edu.co",
+    password: "est123",
+    code: "2022115032",
+    detail: "Ingeniería de Sistemas · Semestre 5",
+  },
+  {
+    id: 2,
+    name: "Mauricio Estupiñán",
+    role: "Instructor",
+    roleId: "instructor",
+    email: "instructor@und.edu.co",
+    password: "doc123",
+    code: "DOC-0381",
+    detail: "Ingeniería de Sistemas",
+  },
+  {
+    id: 3,
+    name: "Camila Mendoza",
+    role: "Instructor",
+    roleId: "instructor",
+    email: "cmendoza@und.edu.co",
+    password: "doc123",
+    code: "DOC-0183",
+    detail: "Matemáticas y Estadística",
+  },
+]
+
+export const adminAccount = {
+  id: 0,
+  name: "Dra. Marcela Vargas",
+  role: "Administrador",
+  roleId: "admin",
+  email: "admin@und.edu.co",
+  password: "admin123",
+  code: "ADMIN-001",
+  detail: "Rectoría Académica",
+}
+
+export const notifications = [
+  {
+    id: 1,
+    title: "Cambio de ambiente — Redes de Computadores",
+    text: "La clase del jueves se realizará en el Lab-4, Bloque D.",
+    time: "Hace 15 min",
+    priority: "Urgente",
+    read: false,
+  },
+  {
+    id: 2,
+    title: "Actualización de horario",
+    text: "La sesión de Programación I iniciará a las 14:30.",
+    time: "Hace 1 h",
+    priority: "Importante",
+    read: false,
+  },
+  {
+    id: 3,
+    title: "Equipo en mantenimiento",
+    text: "El proyector del ambiente B-105 estará disponible mañana.",
+    time: "Ayer",
+    priority: "Información",
+    read: true,
+  },
+]
