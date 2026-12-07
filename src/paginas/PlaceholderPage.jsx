@@ -1,6 +1,5 @@
 import PageHeader from "../componentes/PageHeader"
 
-
 const content = {
   instructors: {
     eyebrow: "Planta de instructores",

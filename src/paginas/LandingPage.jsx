@@ -1,5 +1,4 @@
-import ClockLogo from "../componentes/ClockLogo";
-
+import ClockLogo from "../componentes/ClockLogo"
 
 export default function LandingPage({ onLogin }) {
   return (

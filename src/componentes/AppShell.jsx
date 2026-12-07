@@ -1,5 +1,5 @@
-import ClockLogo from "./ClockLogo"
 import { navigation, profiles } from "../data/demo"
+import ClockLogo from "./ClockLogo"
 
 export default function AppShell({
   role,
@@ -11,16 +11,20 @@ export default function AppShell({
 }) {
   const profile = currentUser
     ? {
-        name: currentUser.name,
-        detail: currentUser.detail,
-        initials: currentUser.name
+        name: currentUser.name || "Usuario",
+        detail: currentUser.detail || "Sin detalle",
+        initials: (currentUser.name || "US")
           .split(" ")
           .map((part) => part[0])
           .join("")
           .slice(0, 2)
           .toUpperCase(),
       }
-    : profiles[role]
+    : profiles[role] || {
+        name: "Invitado",
+        detail: "Sesión no iniciada",
+        initials: "IN",
+      }
 
   return (
     <div className="min-h-screen bg-[#F5F7FB] lg:flex">
@@ -52,10 +56,10 @@ export default function AppShell({
         </div>
 
         <nav className="flex gap-1 overflow-x-auto p-3 lg:flex-1 lg:flex-col lg:overflow-y-auto">
-          {navigation[role].map((item) => (
+           {(navigation?.[role] || []).map((item) => (
             <button
               key={item.id}
-              onClick={() => onNavigate(item.id)}
+              onClick={() => onNavigate?.(item.id)}
               className={`flex shrink-0 items-center gap-3 rounded-lg px-3 py-2.5 text-left text-sm transition-colors lg:w-full ${
                 currentPage === item.id
                   ? "bg-white font-semibold text-[#0E2A5C]"

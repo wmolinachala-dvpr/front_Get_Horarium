@@ -3,7 +3,7 @@ import ScheduleGrid from "../componentes/ScheduleGrid"
 import StatCard from "../componentes/StatCard"
 import { schedule } from "../data/demo"
 
-export default function HorariosPage({ role }) {
+export default function SchedulePage({ role }) {
   const [editing, setEditing] = useState(false)
   const [saved, setSaved] = useState(false)
 

@@ -1,7 +1,5 @@
-
 import PageHeader from "../componentes/PageHeader"
 import StatCard from "../componentes/StatCard"
-
 
 export default function ReportsPage({ users, schedule, environments }) {
   return (

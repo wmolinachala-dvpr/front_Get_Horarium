@@ -1,7 +1,6 @@
-import { useState } from "react";
-import PageHeader from "../componentes/PageHeader";
-import { schedule } from "../data/demo";
-
+import { useState } from "react"
+import { schedule } from "../data/demo"
+import PageHeader from "../componentes/PageHeader"
 
 export default function AbsencesPage() {
   const [absences, setAbsences] = useState([
@@ -32,7 +31,7 @@ export default function AbsencesPage() {
 
   return (
     <div className="space-y-8">
-      <PageHeader
+       <PageHeader
         eyebrow="Gestión personal"
         title="Ausencias y Reemplazos"
         description="Registra una ausencia para informar a la coordinación."

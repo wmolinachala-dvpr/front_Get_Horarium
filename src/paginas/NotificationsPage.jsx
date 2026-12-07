@@ -1,7 +1,6 @@
 import { useState } from "react"
 import PageHeader from "../componentes/PageHeader"
 
-
 export default function NotificationsPage({
   role,
   notifications,

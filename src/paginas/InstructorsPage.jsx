@@ -1,11 +1,12 @@
 import PageHeader from "../componentes/PageHeader"
 
+
 export default function InstructorsPage({ users }) {
   const instructors = users.filter((user) => user.roleId === "instructor")
 
   return (
     <div className="space-y-8">
-      <PageHeader
+       <PageHeader
         eyebrow="Planta de instructores"
         title="Registro de Instructores"
         description="Consulta los instructores registrados y su información académica."
